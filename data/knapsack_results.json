@@ -1,0 +1,82 @@
+[
+  {
+    "capacity": 10000,
+    "size": 1000,
+    "dp_value": 264006.2200000001,
+    "dp_time_ms": 1906.846284866333,
+    "dp_items_selected": 401,
+    "greedy_value": 263874.6700000002,
+    "greedy_time_ms": 0.0,
+    "greedy_items_selected": 402
+  },
+  {
+    "capacity": 10000,
+    "size": 2000,
+    "dp_value": 380010.02000000037,
+    "dp_time_ms": 3836.839437484741,
+    "dp_items_selected": 559,
+    "greedy_value": 379917.0299999997,
+    "greedy_time_ms": 0.0,
+    "greedy_items_selected": 560
+  },
+  {
+    "capacity": 10000,
+    "size": 3000,
+    "dp_value": 446806.6499999999,
+    "dp_time_ms": 5815.781593322754,
+    "dp_items_selected": 661,
+    "greedy_value": 446801.2099999998,
+    "greedy_time_ms": 1.5015602111816406,
+    "greedy_items_selected": 663
+  },
+  {
+    "capacity": 10000,
+    "size": 5000,
+    "dp_value": 604704.2000000007,
+    "dp_time_ms": 9646.639108657837,
+    "dp_items_selected": 887,
+    "greedy_value": 604648.4200000004,
+    "greedy_time_ms": 1.5184879302978516,
+    "greedy_items_selected": 887
+  },
+  {
+    "capacity": 100000,
+    "size": 1000,
+    "dp_value": 553059.98,
+    "dp_time_ms": 20535.941123962402,
+    "dp_items_selected": 1000,
+    "greedy_value": 553059.9799999994,
+    "greedy_time_ms": 0.0,
+    "greedy_items_selected": 1000
+  },
+  {
+    "capacity": 100000,
+    "size": 2000,
+    "dp_value": 1086252.8800000001,
+    "dp_time_ms": 42507.03692436218,
+    "dp_items_selected": 1988,
+    "greedy_value": 1086217.6900000016,
+    "greedy_time_ms": 4.825115203857422,
+    "greedy_items_selected": 1988
+  },
+  {
+    "capacity": 100000,
+    "size": 3000,
+    "dp_value": 1478400.8800000004,
+    "dp_time_ms": 82755.69009780884,
+    "dp_items_selected": 2300,
+    "greedy_value": 1478398.4999999995,
+    "greedy_time_ms": 2.6483535766601562,
+    "greedy_items_selected": 2301
+  },
+  {
+    "capacity": 100000,
+    "size": 5000,
+    "dp_value": 1896173.3399999973,
+    "dp_time_ms": 134021.65508270264,
+    "dp_items_selected": 2846,
+    "greedy_value": 1896137.5100000014,
+    "greedy_time_ms": 3.8368701934814453,
+    "greedy_items_selected": 2846
+  }
+]

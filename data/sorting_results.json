@@ -1,0 +1,56 @@
+[
+  {
+    "size": 10,
+    "bubble_time_ms": 0.0,
+    "bubble_compares": 42,
+    "merge_time_ms": 0.0,
+    "merge_compares": 23,
+    "quick_time_ms": 0.0,
+    "quick_compares": 20
+  },
+  {
+    "size": 100,
+    "bubble_time_ms": 0.0,
+    "bubble_compares": 4940,
+    "merge_time_ms": 0.0,
+    "merge_compares": 541,
+    "quick_time_ms": 0.0,
+    "quick_compares": 721
+  },
+  {
+    "size": 1000,
+    "bubble_time_ms": 35.91799736022949,
+    "bubble_compares": 496097,
+    "merge_time_ms": 2.006053924560547,
+    "merge_compares": 8693,
+    "quick_time_ms": 1.0144710540771484,
+    "quick_compares": 11721
+  },
+  {
+    "size": 2000,
+    "bubble_time_ms": 146.0554599761963,
+    "bubble_compares": 1997347,
+    "merge_time_ms": 3.988027572631836,
+    "merge_compares": 19409,
+    "quick_time_ms": 1.5094280242919922,
+    "quick_compares": 24436
+  },
+  {
+    "size": 5000,
+    "bubble_time_ms": 939.0308856964111,
+    "bubble_compares": 12491829,
+    "merge_time_ms": 7.611513137817383,
+    "merge_compares": 55190,
+    "quick_time_ms": 5.069732666015625,
+    "quick_compares": 70363
+  },
+  {
+    "size": 10000,
+    "bubble_time_ms": 3835.752010345459,
+    "bubble_compares": 49986485,
+    "merge_time_ms": 16.379117965698242,
+    "merge_compares": 120508,
+    "quick_time_ms": 10.285615921020508,
+    "quick_compares": 152352
+  }
+]
